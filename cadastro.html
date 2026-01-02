@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<body class="text-center">
+    <main class="form-signin">
+        <header class="mb-4">
+            <img src="imagens/Logo toddynho.png" alt="Logo Toddynho" width="120">
+        </header>
+
+        <h1 class="h3 mb-3 fw-normal">Cadastro</h1>
+        <form>
+            <div class="form-floating mb-2">
+                <input type="text" placeholder="Nome" class="form-control">
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="email" placeholder="Email" class="form-control">
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="password" placeholder="Senha" class="form-control">
+            </div>
+
+            <div class="form-floating mb-2">
+                <input type="tel" placeholder="Telefone" class="form-control" pattern="[0-9]{10,11}" required>
+            </div>
+
+            <div class="text-start mb-2">
+                <label class="form-label" for="nascimento">Data de nascimento</label>
+                <input type="date" name="nascimento" class="form-control" id="nascimento">
+            </div>
+
+            <div class="mb-3 text-start">
+                <label class="form-label" for="cnh">CNH</label>
+                <input class="form-control" type="file">
+            </div>
+
+            
+            <div class="mb-3 text-start">
+                <h2 class="h6">Sexo</h2>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="genero" id="masc">
+                    <label class="form-check-label" for="masc">Masculino</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="genero" id="femi">
+                    <label class="form-check-label" for="femi">Feminino</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="genero" id="outro">
+                    <label class="form-check-label" for="outro">Outro</label>
+                </div>
+            </div>
+
+            <div class="mb-3 text-start">
+                <label for="estado" class="form-label">Estado</label>
+                <select id="estado" class="form-select">
+                    <option disabled selected>Informe seu estado</option>
+                    <option>São Paulo</option>
+                    <option>Rio de Janeiro</option>
+                    <option>Santa Catarina</option>
+                    <option>Rio Grande do Sul</option>
+                    <option>Pará</option>
+                    <option>Mato Grosso</option>
+                    <option>Mato Grosso do Sul</option>
+                    <option>Sergipe</option>
+                    <option>Brasília</option>
+                    <option>Acre</option>
+                    <option>Alagoas</option>
+                    <option>Amapá</option>
+                    <option>Amazonas</option>
+                    <option>Bahia</option>
+                    <option>Ceará</option>
+                    <option>Espírito Santo</option>
+                    <option>Goiás</option>
+                    <option>Maranhão</option>
+                    <option>Pernanbuco</option>
+                    <option>Minas Gerais</option>
+                    <option>Piauí</option>
+                    <option>Tocantins</option>
+                    <option>Rondônia</option>
+                    <option>Roraima</option>
+                    <option>Rio Grande do Norte</option>
+                </select>
+            </div>
+
+            
+            <div class="form-check mb-3 text-start">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">Concordo com os <a href="">termos de uso</a></label>
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit">Finalizar cadastro</button>
+
+            <footer class="mt-3">
+                <a href="login.html" class="text-muted">Já tem uma conta? Faça seu Login!</a>
+            </footer>
+        </form>
+    </main>
+</body>
+</html>
